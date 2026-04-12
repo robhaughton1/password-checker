@@ -29,7 +29,4 @@ while True:
             RULE += 1
     if PASSWORD:
         break
-    if RULE is None:
-        print("Uh oh! You broke the code!")
-        break
 print(f"Your password '{PASSWORD}' is rated {RULE} out of 5. {rating()}")
